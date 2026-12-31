@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Education Section — Minimal Asymmetric Editorial Layout
+   ========================================================================== */
+
+.education {
+  background-color: var(--graphite);
+}
+
+.education__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: start;
+}
+
+.education__title {
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
+}
+
+.education__detail {
+  padding: clamp(2rem, 4vw, 3.25rem) 0;
+  border-top: 1px solid var(--beige);
+  border-bottom: 1px solid var(--line-medium);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem 3rem;
+  align-items: end;
+}
+
+.education__degree {
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 3.3vw, 2.65rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  color: var(--cream);
+  margin-bottom: 0.45rem;
+}
+
+.education__field {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--beige);
+  margin-bottom: 1.1rem;
+}
+
+.education__institution {
+  font-size: 0.98rem;
+  color: var(--taupe);
+}
+
+.education__years {
+  font-family: var(--font-mono);
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--champagne);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .education__grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .education__detail {
+    grid-template-columns: 1fr;
+  }
+}

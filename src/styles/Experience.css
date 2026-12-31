@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Experience Timeline — Animated Vertical Spine
+   ========================================================================== */
+
+.experience {
+  background-color: var(--graphite-deep);
+}
+
+.experience__header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr);
+  gap: 1.5rem 4rem;
+  align-items: end;
+  margin-bottom: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.experience__title {
+  font-size: clamp(2.6rem, 5.6vw, 4.75rem);
+}
+
+.experience__intro {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--taupe);
+  max-width: 380px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 980px;
+  margin-left: clamp(0rem, 4vw, 4.5rem);
+  padding-left: clamp(2rem, 4.5vw, 4rem);
+}
+
+.timeline__track {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: var(--line-subtle);
+}
+
+.timeline__progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: var(--beige);
+  transform-origin: top center;
+  transform: scaleY(0);
+  will-change: transform;
+}
+
+.timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr) auto;
+  gap: 0.75rem 2rem;
+  align-items: baseline;
+  padding-block: clamp(1.75rem, 3vw, 2.5rem);
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.timeline__node {
+  position: absolute;
+  left: calc(-1 * clamp(2rem, 4.5vw, 4rem) - 4.5px);
+  top: clamp(2.25rem, 3.6vw, 3rem);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--graphite-deep);
+  border: 1.5px solid var(--beige);
+}
+
+.timeline__num {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--champagne);
+}
+
+.timeline__org {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--cream);
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
+}
+
+.timeline__role {
+  font-size: 0.96rem;
+  color: var(--beige);
+}
+
+.timeline__type {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-left: 0.75rem;
+}
+
+.timeline__date {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--champagne);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .experience__header {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .timeline__item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .timeline__type {
+    display: block;
+    margin-left: 0;
+    margin-top: 0.25rem;
+  }
+}

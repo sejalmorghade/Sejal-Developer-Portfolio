@@ -1,0 +1,114 @@
+/* ==========================================================================
+   Asymmetric Editorial About Section
+   ========================================================================== */
+
+.about {
+  background-color: var(--graphite);
+}
+
+.about__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.about__title {
+  font-size: clamp(2.8rem, 6.2vw, 5.2rem);
+  max-width: 720px;
+}
+
+.about__index {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--champagne);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(3rem, 7vw, 6.5rem);
+  align-items: start;
+}
+
+.about__aside {
+  position: relative;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line-medium);
+}
+
+.about__manifesto {
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 2.15vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.32;
+  color: var(--beige);
+  margin-bottom: 2.5rem;
+}
+
+.about__facts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.about__fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.about__fact-label {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--taupe-dim);
+}
+
+.about__fact-val {
+  font-size: 0.96rem;
+  color: var(--cream);
+}
+
+/* Offset Biography Column */
+.about__body {
+  padding-top: clamp(0rem, 4vw, 3.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.45rem;
+  max-width: 62ch;
+}
+
+.about__paragraph {
+  font-size: clamp(1rem, 1.22vw, 1.12rem);
+  line-height: 1.88;
+  color: var(--taupe);
+}
+
+.about__paragraph--lead {
+  font-family: var(--font-heading);
+  font-size: clamp(1.22rem, 1.8vw, 1.52rem);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.48;
+  color: var(--cream);
+}
+
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about__body {
+    padding-top: 0;
+  }
+}

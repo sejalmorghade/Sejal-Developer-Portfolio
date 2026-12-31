@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Scattered Editorial Skills Section — Irregular Offset Grid
+   ========================================================================== */
+
+.skills {
+  background-color: var(--graphite-deep);
+}
+
+.skills__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.7fr);
+  gap: 2rem 4rem;
+  align-items: end;
+  margin-bottom: clamp(3.5rem, 6.5vw, 5.5rem);
+}
+
+.skills__title {
+  font-size: clamp(2.6rem, 5.8vw, 4.9rem);
+}
+
+.skills__note {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--taupe);
+  max-width: 380px;
+}
+
+/* Irregular staggered editorial layout */
+.skills__canvas {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+.skill-cluster {
+  position: relative;
+  padding: 2rem 0 1.75rem;
+  border-top: 1px solid var(--line-medium);
+}
+
+.skill-cluster--frontend {
+  grid-column: 1 / 6;
+}
+
+.skill-cluster--backend {
+  grid-column: 7 / 13;
+  margin-top: clamp(0rem, 4vw, 3.5rem);
+}
+
+.skill-cluster--database {
+  grid-column: 2 / 6;
+  margin-top: clamp(0rem, 3vw, 2rem);
+}
+
+.skill-cluster--tools {
+  grid-column: 7 / 12;
+  margin-top: clamp(-2rem, 1vw, 0rem);
+}
+
+.skill-cluster__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.skill-cluster__title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--cream);
+}
+
+.skill-cluster__num {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--champagne);
+}
+
+.skill-cluster__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.62rem 1.05rem;
+  border: 1px solid var(--line-subtle);
+  background-color: var(--graphite-surface);
+  color: var(--cream);
+  font-size: 0.88rem;
+  border-radius: 999px;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.skill-pill svg {
+  color: var(--beige);
+  flex-shrink: 0;
+  transition: color var(--transition-fast);
+}
+
+.skill-pill:hover {
+  border-color: var(--beige);
+  background-color: var(--beige);
+  color: var(--graphite-deep);
+  transform: translateY(-2px);
+}
+
+.skill-pill:hover svg {
+  color: var(--graphite-deep);
+}
+
+@media (max-width: 960px) {
+  .skills__top {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .skill-cluster--frontend,
+  .skill-cluster--backend,
+  .skill-cluster--database,
+  .skill-cluster--tools {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+}
