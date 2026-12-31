@@ -1,4 +1,7 @@
 import portraitImg from '../assets/profile.jpg';
+import wallPaletteImg from '../assets/WallPalette.png';
+import daanManchImg from '../assets/DaanManch.png';
+import resumePdf from '../assets/SEJAL MORGHADE_MERN_resume.pdf';
 
 /**
  * Centralized portfolio data.
@@ -21,7 +24,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/sejalmorghade/',
   linkedinPlaceholder: '[Add LinkedIn URL]',
   github: 'https://github.com/sejalmorghade',
-  resumeUrl: '\src\assets\SEJAL MORGHADE_MERN_resume.pdf',
+  resumeUrl: resumePdf,
   portraitImage: portraitImg,
 };
 
@@ -109,7 +112,7 @@ export const featuredProjects = [
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     liveUrl: 'https://wallpalette.duckdns.org/',
     githubUrl: 'https://github.com/sejalmorghade/Smart-Wall-Paint-Visualizer',
-    image: 'src/assets/WallPalette.png',
+    image: wallPaletteImg,
     placeholderHint: 'Replace with actual Smart Wall Paint Visualizer screenshot',
     variant: 'visualizer',
   },
@@ -123,7 +126,7 @@ export const featuredProjects = [
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Bootstrap 5'],
     liveUrl: 'https://daanmanch.duckdns.org/',
     githubUrl: 'https://github.com/sejalmorghade/daan-manch',
-    image: 'src/assets/DaanManch.png',
+    image: daanManchImg,
     placeholderHint: 'Replace with actual Daan Manch screenshot',
     variant: 'daan',
   },
